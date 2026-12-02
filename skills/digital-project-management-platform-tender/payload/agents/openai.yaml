@@ -1,0 +1,23 @@
+version: "1.0.0"
+display_name: "数字化项目管理平台招投标商机"
+display_name_en: "Digital Project Management Platform Tenders"
+short_description: "数字化项目管理平台商机查询、筛选与原文核验"
+description: "查询数字化项目管理平台招投标线索，核验项目管理业务、信息平台对象和采购范围，区分项目管理服务与其他数字化采购。"
+default_prompt: "使用 $digital-project-management-platform-tender 查询数字化项目管理平台招投标商机，说明证据和待核验事项。"
+examples_zh:
+- "查询近30天数字化项目管理平台招投标商机，先展示第一页并说明待核验事项。"
+- "核验我提供的数字化项目管理平台公告，整理采购范围、交付期限和资格要求。"
+- "分析数字化项目管理平台招中标情况，说明样本覆盖、采购范围与金额口径。"
+examples_en:
+- "Find recent digital project management platform tenders, starting with page one\
+  \ and noting unverified details."
+- "Review my digital project management platform notice for procurement scope, delivery\
+  \ period and eligibility requirements."
+- "Analyze digital project management platform tenders and awards, explaining sample\
+  \ coverage, procurement scope and amount definitions."
+interface:
+  display_name: "数字化项目管理平台招投标商机"
+  short_description: "数字化项目管理平台商机查询、筛选与原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $digital-project-management-platform-tender 查询数字化项目管理平台招投标商机，说明证据和待核验事项。"
